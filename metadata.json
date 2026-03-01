@@ -1,0 +1,5 @@
+{
+  "name": "CampusTwin - Space Analytics",
+  "description": "Real-time digital twin for campus space utilization, featuring predictive heatmaps, drill-down analytics, and an AI-powered spatial assistant.",
+  "requestFramePermissions": []
+}
